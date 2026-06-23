@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Navbar</title>
+        <link rel="stylesheet" href="services.css">
+    </head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <h1>Kedai <span class="tec">Paceee</span></h1>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="services.html">Services</a></li>
+        </ul>
+         <div class="navbar-order">
+        <a href="login.html">
+        <button>Pesan Sekarang</button>
+        </a>
+        </div>
+    </nav>
+    <section class="contact">
+        <h1>Form Pemesanan</h1>
+        <form>
+            <input type="text" placeholder="Nama">
+            <input type="number" placeholder="Nomor Meja">
+            <select>
+                <option>Pilih Pesanan</option>
+                <optgroup label="Makanan">
+                    <option>Kentang goreng</option>
+                    <option>Baso Goreng</option>
+                    <option>Pangsit Chili Oil </option>
+                    <option>Cireng Isi</option>
+                    <option>Nasi Goreng</option>
+                    <option>Indomie kuah & Goreng</option>
+                    <option>Kwetiau</option>
+                    <option>Ikan Bakar </option>
+                </optgroup>
+                <optgroup label="Minuman">
+                    <option>Americano</option>
+                    <option>Hazelnut Coffe</option>
+                    <option>Latte</option>
+                    <option>Coffe Brown Sugar</option>
+                    <option>Es Teh</option>
+                    <option>Lemon Tea</option>
+                    <option>Matcha</option>
+                    <option>Air Mineral</option>
+                </optgroup>
+            </select>
+            <input type="number" placeholder="Jumlah Pesanan" min="1">
+            <div class="pilihan">
+                <td><input type="radio" name="order_type">Dine In
+                <input type="radio" name="order_type">Take Away</td>
+            </div>
+        </form>
+    </section>
+</nav>

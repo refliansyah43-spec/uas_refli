@@ -1,0 +1,83 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.navbar{
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 15px 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-logo h1{
+    font-size: 35px;
+    color: orange;
+}
+.navbar-logo .tec{
+    color: white;
+}
+.navbar ul{
+    list-style: none;
+    gap: 25px;
+    display: flex;
+}
+.navbar ul li {
+    position: relative;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+.navbar ul li a:before{
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: 5px;
+    background-color: darkgoldenrod;
+    transition: 0.3s ease;
+}
+.navbar ul li a:hover{
+    color: darkgoldenrod;
+}
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(home.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.home .isi{
+    padding: 1.4rem 7%;
+    max-width: 50rem;
+}
+.home .isi h1{
+    margin-top: 1rem;
+    font-size: 45px;
+    color: white;
+}
+.home .isi p{
+    font-size: 18px;
+    color: white;
+    font-weight: 400;
+}
+.home .isi .cta{
+    margin-top: 1rem;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    font-size: 18px;
+    color: white;
+    background-color: darkgoldenrod;
+    border-radius: 0.2rem;
+}

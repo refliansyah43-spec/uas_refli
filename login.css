@@ -1,0 +1,163 @@
+@import
+url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(cafe.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.wraper {
+    width: 400px;
+    border: 2px solid rgba(255, 255, 255, .3);
+    color: white;
+    border-radius: 10px;
+    padding: 40px 30px;
+    background: rgba(0, 0, 0, 0.2); /* Opsional: sedikit efek gelap transparan agar form terbaca di background foto */
+    backdrop-filter: blur(5px);
+}
+
+.wraper h1 {
+    font-size: 35px;
+    text-align: center;
+}
+
+.wraper .input-box {
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: whitesmoke;
+    padding: 20px 45px 20px 20px; 
+}
+
+.input-box input::placeholder {
+    color: whitesmoke;
+}
+
+.lupa-pass {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px 0;
+}
+
+.lupa-pass a {
+    color: white;
+    text-decoration: none;
+}
+
+.lupa-pass a:hover {
+    text-decoration: underline;
+}
+
+.lupa-pass input[type="checkbox"] {
+    accent-color: white;
+    margin-right: 3px;
+}
+
+.button {
+    width: 100%;
+    height: 50px;
+    background: white;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.tamu-box {
+    text-align: center;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.tamu-box span {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+    position: relative;
+    width: 100%;
+}
+
+.tamu-box span::before,
+.tamu-box span::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 35%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.tamu-box span::before { left: 0; }
+.tamu-box span::after { right: 0; }
+
+.btn-tamu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-tamu:hover {
+    background: white;
+    color: #333;
+}
+
+.link-daftar {
+    font-size: 14.5px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.link-daftar p {
+    color: white;
+}
+
+.link-daftar p a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-daftar p a:hover {
+    text-decoration: underline;
+}
